@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WalkDivine</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0A0A0E;
+            color: #E0E0E0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0A0A0E 100%);
+            border-bottom: 2px solid #9945FF;
+            padding: 24px 0;
+            text-align: center;
+        }
+        header h1 { color: #9945FF; font-size: 2rem; margin-bottom: 4px; }
+        header p { color: #14F195; font-size: 1.1rem; }
+        nav {
+            background-color: #111118;
+            padding: 12px 0;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+        nav a {
+            color: #E0E0E0;
+            text-decoration: none;
+            margin: 0 14px;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+        nav a:hover { color: #9945FF; }
+        nav a.active { color: #14F195; font-weight: bold; }
+        main { max-width: 960px; margin: 40px auto; padding: 0 20px; flex: 1; }
+        h2 { color: #9945FF; margin: 32px 0 16px; font-size: 1.5rem; }
+        h3 { color: #14F195; margin: 24px 0 12px; font-size: 1.2rem; }
+        p, li { margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; }
+        a { color: #9945FF; text-decoration: none; }
+        a:hover { color: #14F195; }
+        .highlight {
+            background-color: #111118;
+            border-left: 3px solid #14F195;
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        footer {
+            background-color: #111118;
+            border-top: 1px solid #222;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: auto;
+        }
+        footer a { color: #9945FF; }
+        @media (max-width: 600px) {
+            nav a { margin: 0 6px; font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WalkDivine</h1>
+        <p>Catholic Pilgrimage Companion</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html" class="active">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="copyright.html">Copyright</a>
+        <a href="license.html">License</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="sanctions.html">Sanctions</a>
+    </nav>
+    <main>
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective Date:</strong> February 2026</p>
+        <p><strong>App Name:</strong> WalkDivine</p>
+        <p><strong>Developer:</strong> ADappvark</p>
+
+        <h3>1. Introduction</h3>
+        <p>ADappvark ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how WalkDivine ("the App") handles information. WalkDivine is a Catholic pilgrimage companion app distributed exclusively through the Solana Seeker dApp Store. This policy applies to all users of the App.</p>
+        <div class="highlight">
+            <p><strong>Summary:</strong> WalkDivine does not collect, transmit, store, or share any personal information whatsoever. The App operates entirely on-device with no external data transmission.</p>
+        </div>
+
+        <h3>2. Information We Do Not Collect</h3>
+        <p>WalkDivine does <strong>not</strong> collect any of the following:</p>
+        <ul>
+            <li><strong>Names</strong> &mdash; We do not collect, request, or store your name or any other personally identifiable name information.</li>
+            <li><strong>Email addresses</strong> &mdash; We do not collect, request, or store email addresses.</li>
+            <li><strong>Location data</strong> &mdash; While the App may request optional coarse location permission (see Section 5), no location data is ever collected, stored, or transmitted.</li>
+            <li><strong>Device identifiers</strong> &mdash; We do not collect device IDs, hardware identifiers, advertising IDs, or any other device fingerprinting data.</li>
+            <li><strong>Analytics data</strong> &mdash; We do not use any analytics frameworks. No usage patterns, session data, or behavioural data is collected.</li>
+            <li><strong>Photos or media</strong> &mdash; We do not access, collect, or store any photos, camera data, or media files.</li>
+            <li><strong>Financial information</strong> &mdash; We do not collect payment information, wallet balances, transaction histories, or any financial data.</li>
+            <li><strong>Cookies or tracking technologies</strong> &mdash; The App does not use cookies, web beacons, pixels, or any other tracking technologies.</li>
+        </ul>
+
+        <h3>3. On-Device Storage</h3>
+        <p>WalkDivine uses Android SharedPreferences to store your app preferences and settings locally on your device. This includes settings such as your preferred measurement unit (metric or imperial) and other user interface preferences.</p>
+        <div class="highlight">
+            <p>All data stored via SharedPreferences remains exclusively on your device. It is never transmitted to any server, cloud service, or third party. This data is automatically removed if you uninstall the App.</p>
+        </div>
+
+        <h3>4. Sign In With Solana (SIWS)</h3>
+        <p>WalkDivine uses Sign In With Solana (SIWS) for identity verification purposes only. When you sign in:</p>
+        <ul>
+            <li>The sign-in process is <strong>read-only</strong>. No transactions are initiated, authorised, or executed.</li>
+            <li>WalkDivine does <strong>not</strong> access your wallet balance, token holdings, or transaction history.</li>
+            <li>Your public key is used solely for identity verification and is not transmitted to any external service.</li>
+            <li>No financial operations of any kind are performed through the SIWS integration.</li>
+        </ul>
+
+        <h3>5. Location Permission</h3>
+        <p>WalkDivine may request the <strong>ACCESS_COARSE_LOCATION</strong> permission. This permission is entirely optional and is used solely for the following purpose:</p>
+        <ul>
+            <li><strong>Metric/Imperial auto-detection:</strong> Coarse location is used only to determine whether to display distances in metric or imperial units based on your approximate region.</li>
+        </ul>
+        <div class="highlight">
+            <p>Location data is never stored, logged, recorded, or transmitted. It is used transiently at the moment of detection and immediately discarded. You may deny this permission and manually select your preferred measurement unit instead.</p>
+        </div>
+
+        <h3>6. Third-Party Services</h3>
+        <p>WalkDivine does <strong>not</strong> integrate with any third-party services that collect user data:</p>
+        <ul>
+            <li><strong>No analytics SDKs</strong> &mdash; No Firebase Analytics, Google Analytics, Mixpanel, or any other analytics platform.</li>
+            <li><strong>No advertising SDKs</strong> &mdash; No ad networks or advertising frameworks of any kind.</li>
+            <li><strong>No crash reporting SDKs</strong> &mdash; No Crashlytics, Sentry, Bugsnag, or any other crash reporting service.</li>
+            <li><strong>No social media SDKs</strong> &mdash; No Facebook SDK, Twitter SDK, or any social media integration.</li>
+        </ul>
+        <p>The only external libraries used are the Solana Mobile Wallet Adapter (MWA) for SIWS functionality and the Seeker SGT verification library, neither of which collect or transmit personal data.</p>
+
+        <h3>7. Children's Privacy</h3>
+        <p>WalkDivine is not directed at children under the age of 18. We do not knowingly collect any information from children. Since WalkDivine collects no personal information from any user, there is no risk of inadvertent collection of children's data.</p>
+
+        <h3>8. Data Security</h3>
+        <p>Since WalkDivine does not collect, transmit, or store any personal data externally, the risk of data breaches is minimised. All on-device data stored via SharedPreferences is protected by the Android operating system's built-in application sandboxing and security mechanisms.</p>
+
+        <h3>9. Your Rights</h3>
+        <p>Since WalkDivine collects no personal data, there is no personal data to access, correct, delete, or port. However, you may at any time:</p>
+        <ul>
+            <li>Revoke the optional location permission through your device settings.</li>
+            <li>Clear the App's local data through your device settings.</li>
+            <li>Uninstall the App, which will remove all locally stored SharedPreferences data.</li>
+        </ul>
+
+        <h3>10. International Users</h3>
+        <p>WalkDivine is distributed through the Solana Seeker dApp Store and may be accessed by users worldwide (subject to sanctions restrictions detailed in our <a href="sanctions.html">Sanctions &amp; Restricted Regions</a> policy). Since no personal data is collected or transmitted, there are no cross-border data transfer concerns.</p>
+
+        <h3>11. Changes to This Privacy Policy</h3>
+        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this Privacy Policy periodically. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+        <h3>12. Contact Us</h3>
+        <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+        <div class="highlight">
+            <p><strong>ADappvark</strong><br>
+            Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </div>
+    </main>
+    <footer>
+        &copy; 2026 ADappvark. All rights reserved. | <a href="mailto:aardappvark@proton.me">Contact</a> | Last updated: February 2026
+    </footer>
+</body>
+</html>
