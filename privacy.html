@@ -91,7 +91,7 @@
         <h3>1. Introduction</h3>
         <p>ADappvark ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how WalkDivine ("the App") handles information. WalkDivine is a Catholic pilgrimage companion app distributed exclusively through the Solana Seeker dApp Store. This policy applies to all users of the App.</p>
         <div class="highlight">
-            <p><strong>Summary:</strong> WalkDivine does not collect, transmit, store, or share any personal information whatsoever. The App operates entirely on-device with no external data transmission.</p>
+            <p><strong>Summary:</strong> WalkDivine collects no personal information. The only data that leaves your device is anonymous, aggregate usage analytics (event counts by country and day) that contain no PII and never include your IP address. All personal content stays on your device.</p>
         </div>
 
         <h3>2. Information We Do Not Collect</h3>
@@ -101,7 +101,7 @@
             <li><strong>Email addresses</strong> &mdash; We do not collect, request, or store email addresses.</li>
             <li><strong>Location data</strong> &mdash; While the App may request optional coarse location permission (see Section 5), no location data is ever collected, stored, or transmitted.</li>
             <li><strong>Device identifiers</strong> &mdash; We do not collect device IDs, hardware identifiers, advertising IDs, or any other device fingerprinting data.</li>
-            <li><strong>Analytics data</strong> &mdash; We do not use any analytics frameworks. No usage patterns, session data, or behavioural data is collected.</li>
+            <li><strong>Personal or behavioural analytics</strong> &mdash; We do not track individuals, build user profiles, record session content, or use behavioural analytics. We do collect anonymous, aggregate event counts (no PII, no IP); see Section 6.</li>
             <li><strong>Photos or media</strong> &mdash; We do not access, collect, or store any photos, camera data, or media files.</li>
             <li><strong>Financial information</strong> &mdash; We do not collect payment information, wallet balances, transaction histories, or any financial data.</li>
             <li><strong>Cookies or tracking technologies</strong> &mdash; The App does not use cookies, web beacons, pixels, or any other tracking technologies.</li>
@@ -110,7 +110,7 @@
         <h3>3. On-Device Storage</h3>
         <p>WalkDivine uses Android SharedPreferences to store your app preferences and settings locally on your device. This includes settings such as your preferred measurement unit (metric or imperial) and other user interface preferences.</p>
         <div class="highlight">
-            <p>All data stored via SharedPreferences remains exclusively on your device. It is never transmitted to any server, cloud service, or third party. This data is automatically removed if you uninstall the App.</p>
+            <p>All personal data stored via SharedPreferences &mdash; your preferences, checklist progress, journal notes, favourites, and wallet connection &mdash; remains exclusively on your device and is never transmitted to any server, cloud service, or third party. The only data sent off the device is the anonymous, aggregate analytics described in Section 6. All local data is automatically removed if you uninstall the App.</p>
         </div>
 
         <h3>4. Sign In With Solana (SIWS)</h3>
@@ -140,6 +140,12 @@
             <li><strong>No social media SDKs</strong> &mdash; No Facebook SDK, Twitter SDK, or any social media integration.</li>
         </ul>
         <p>The only external libraries used are the Solana Mobile Wallet Adapter (MWA) for SIWS functionality and the Seeker SGT verification library, neither of which collect or transmit personal data.</p>
+        <h3>6a. Anonymous Aggregate Analytics</h3>
+        <p>WalkDivine uses its own first-party analytics endpoint (not a third-party SDK) to understand, in aggregate, how and where the App is used. When an in-app event occurs &mdash; for example the App being opened or a route being viewed &mdash; the App sends the event name to our analytics endpoint, which records only an aggregate count keyed by event, the country the request came from, and the date.</p>
+        <div class="highlight">
+            <p><strong>What is never collected or stored:</strong> no name, email, account, device identifier, or advertising identifier; no wallet address, journal text, favourites, or route history; and <strong>no IP address</strong> &mdash; your IP is never logged or stored, because the country is derived at the network edge and the raw IP is immediately discarded. Only non-identifying aggregate counts are retained.</p>
+        </div>
+        <p>Because only anonymous aggregate counts are kept, this data is not personal data under GDPR Recital 26 and comparable frameworks (CCPA, LGPD, APPI, PIPA), and no consent is required. The live aggregate figures are publicly viewable at the analytics service’s <code>/public-stats</code> verification endpoint.</p>
 
         <h3>7. Children's Privacy</h3>
         <p>WalkDivine is not directed at children under the age of 18. We do not knowingly collect any information from children. Since WalkDivine collects no personal information from any user, there is no risk of inadvertent collection of children's data.</p>
